@@ -24,8 +24,13 @@ public class Ejercicio1 {
 		System.out.println("hola2");
 
 	}
-	
+
 	private static void hola3() {
 		System.out.println("hola3");
+	}
+	
+	private static void hola4() {
+		System.out.println("hola4");
+
 	}
 }
