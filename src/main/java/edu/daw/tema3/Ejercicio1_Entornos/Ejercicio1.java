@@ -9,11 +9,19 @@ public class Ejercicio1 {
 			System.out.println(i++);
 		}
 
+
 		hola1();
+		hola2();
 	}
 
 	private static void hola1() {
-		System.out.println("hola");
+
+		System.out.println("hola1");
+	}
+
+	private static void hola2() {
+
+		System.out.println("hola2");
 
 	}
 }
